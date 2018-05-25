@@ -91,7 +91,7 @@ signature = MD5(params_str) = '123123123123123123'
 | merchant_order_no        |  true | 商户订单号
 | status       |  true | 订单状态 success 成功 fail 为失败 pending 处理中
 | timestamp  |  true | 时间戳
-| code_url      |  false | 二维码url
+| url      |  false | 二维码url
 
 ### 回调参数
 - 成功请返回success
@@ -104,7 +104,6 @@ signature = MD5(params_str) = '123123123123123123'
 | status       |  true | 订单状态 success 成功 fail 为失败
 | timestamp  |  true | 时间戳
 | amount  |  true | 金额
-| code_url      |  false | 二维码url
 
 
 ## 银行网关支付接口
